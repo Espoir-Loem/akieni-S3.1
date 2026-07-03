@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Métadonnées du document -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page de Profil Personnel - Espoir LOEMBA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- En-tête de la page -->
+    <header>
+        <figure class="profile-img">
+            <img src="./assets/profile.jpeg" alt="Portrait d'Espoir LOEMBA" width="200" height="200">
+        </figure>
+        <div>
+            <h1>Espoir LOEMBA</h1>
+            <p>Étudiant en développement Fullstack à Akieni Academy</p>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+
+        <!-- Section : Biographie -->
+        <section>
+            <h2>À propos de moi</h2>
+            <p>
+                Je suis actuellement étudiant en développement fullstack à l'Akieni Academy, 
+                où je me forme aux métiers du numérique. Passionné par le développement web, 
+                j'apprends chaque jour à maîtriser les technologies front-end et back-end 
+                pour devenir un développeur complet.
+            </p>
+            <p>
+                Mon objectif est de pouvoir concevoir des applications web performantes 
+                et intuitives, en mettant l'utilisateur au cœur de mes réalisations.
+            </p>
+        </section>
+
+        <!-- Section : Compétences -->
+        <section>
+            <h2>Compétences en cours d'acquisition</h2>
+            <ul>
+                <li>HTML5 / CSS3</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Node.js / Express</li>
+                <li>Git / GitHub</li>
+                <li>Next.js</li>
+                <li>Travail en équipe</li>
+            </ul>
+        </section>
+
+        <!-- Section : Formation -->
+        <section>
+            <h2>Formation</h2>
+            <dl>
+                <dt>2025 - 2026</dt>
+                <dd><strong>Développement Fullstack</strong> — Akieni Academy, Brazzaville</dd>
+            </dl>
+        </section>
+
+        <!-- Section : Réseaux sociaux -->
+        <section>
+            <h2>Réseaux sociaux</h2>
+            <ul class="social-links">
+                <li><a href="https://www.linkedin.com/in/espoir-loemba/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://github.com/Espoir-Loem" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+        </section>
+
+        <!-- Section : Formulaire de contact -->
+        <section>
+            <h2>Contactez-moi</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                </div>
+                <div>
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" placeholder="email@exemple.com" required>
+                </div>
+                <div>
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+                </div>
+                <div>
+                    <button type="submit">Envoyer</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>© 2026 Espoir LOEMBA. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
